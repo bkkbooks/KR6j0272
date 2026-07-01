@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6j0272/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0272/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 大悲心陀羅尼修行念誦略儀
+  identifiers:
+    krp: KR6j0272
+    cbeta: T20n1066
+    cbeta_old_id: T20n1066
+    authorityid: CA0000564
+    json_key: T1066
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1066.xml
+    old_id: T20n1066
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0272_000-T.yaml, hash: 'sha256:24a43619468939c739bc0732bb3ddf38ebefdf391649bab61489cdd44e9023a9'}
+  - {seq: 1, filename: KR6j0272_001-T.yaml, hash: 'sha256:a346fe24f498a76fa4a6dce23d59152ed8ad5a27927b5a9cc4faa87cbc8be777'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0272_000-T.markers.yaml, hash: 'sha256:47c581e7ad8f7b42305adac37799a0ac23b4763047d084e9fb0b7d7a452c6c5a'}
+  - {seq: 1, role: markers, filename: assets/KR6j0272_001-T.markers.yaml, hash: 'sha256:5762cbf6b7e9ecc46272b1da0ea21bf3f25c98246b91b941d61f03c34755d46b'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0272_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 3085
+  label: 大悲心陀羅尼修行念誦略儀
+  type: juan
+  level: 1
+hash: sha256:889c1c23fb67e715917a7cc1418939f4b3444251425f150cbd46ed97fabf5fa7

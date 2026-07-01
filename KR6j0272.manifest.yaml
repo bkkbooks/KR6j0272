@@ -1,0 +1,42 @@
+canonical_identifier: bkk:krp/KR6j0272/v1
+canonical_location: https://kanripo.org/bkk/KR6j0272/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 大悲心陀羅尼修行念誦略儀
+  identifiers:
+    alt_id:
+    - T20n1066
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1066.xml
+    old_id: T20n1066
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0272_000.yaml, hash: 'sha256:24a43619468939c739bc0732bb3ddf38ebefdf391649bab61489cdd44e9023a9'}
+  - {seq: 1, filename: KR6j0272_001.yaml, hash: 'sha256:1880f5647b270bbfa69448b00ed60ae8f222abd26da0b846c33c84c14bc9d8a6'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0272_001.markers.yaml, hash: 'sha256:bc0447b62dcf0c251f4aba63fcad56741a1fc6783959c5bf96750f419f604806'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0272_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 3085
+  label: 大悲心陀羅尼修行念誦略儀
+  type: juan
+  level: 1
+hash: sha256:303246ee88f2c4463736d3ce61e6aa24a9160563933eabe3e3b6e4e5fa71c735
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
