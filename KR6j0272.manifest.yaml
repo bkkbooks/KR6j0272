@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0272_000.yaml, hash: 'sha256:24a43619468939c739bc0732bb3ddf38ebefdf391649bab61489cdd44e9023a9'}
-  - {seq: 1, filename: KR6j0272_001.yaml, hash: 'sha256:1880f5647b270bbfa69448b00ed60ae8f222abd26da0b846c33c84c14bc9d8a6'}
+  - {seq: 1, filename: KR6j0272_001.yaml, hash: 'sha256:a346fe24f498a76fa4a6dce23d59152ed8ad5a27927b5a9cc4faa87cbc8be777'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0272_001.markers.yaml, hash: 'sha256:bc0447b62dcf0c251f4aba63fcad56741a1fc6783959c5bf96750f419f604806'}
+  - {seq: 0, role: markers, filename: assets/KR6j0272_000.markers.yaml, hash: 'sha256:c8db421f2494da8a1b7df4a7c84c64c935c32808e856613bf31eeea71710506a'}
+  - {seq: 1, role: markers, filename: assets/KR6j0272_001.markers.yaml, hash: 'sha256:640c1436f0160bd03a2b06ee4d6d1a0457fbc8bfb469a16ad999f74d26eb1e95'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,7 +37,4 @@ table_of_contents:
   label: 大悲心陀羅尼修行念誦略儀
   type: juan
   level: 1
-hash: sha256:303246ee88f2c4463736d3ce61e6aa24a9160563933eabe3e3b6e4e5fa71c735
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:93bd9d4e676c7716073423a3bad24d0519b357ad4284042f88c983e04885e107
