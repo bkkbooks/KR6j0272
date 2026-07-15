@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0272/v1
 canonical_location: https://kanripo.org/bkk/KR6j0272/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 大悲心陀羅尼修行念誦略儀
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0272_000.yaml, hash: 'sha256:24a43619468939c739bc0732bb3ddf38ebefdf391649bab61489cdd44e9023a9'}
-  - {seq: 1, filename: KR6j0272_001.yaml, hash: 'sha256:a346fe24f498a76fa4a6dce23d59152ed8ad5a27927b5a9cc4faa87cbc8be777'}
+  - {seq: 1, filename: KR6j0272_001.yaml, hash: 'sha256:409ea7f8fda530d4b0b87f78af9522e26ab7cdc1823f6c5070505630403d2e98'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0272_000.markers.yaml, hash: 'sha256:c8db421f2494da8a1b7df4a7c84c64c935c32808e856613bf31eeea71710506a'}
-  - {seq: 1, role: markers, filename: assets/KR6j0272_001.markers.yaml, hash: 'sha256:640c1436f0160bd03a2b06ee4d6d1a0457fbc8bfb469a16ad999f74d26eb1e95'}
+  - {seq: 1, role: markers, filename: assets/KR6j0272_001.markers.yaml, hash: 'sha256:400076639751772707a81b2581b23142a455f7f3212a4bad11d9f88c7afdd0aa'}
 table_of_contents:
 - ref:
     seq: 1
@@ -37,4 +37,7 @@ table_of_contents:
   label: 大悲心陀羅尼修行念誦略儀
   type: juan
   level: 1
-hash: sha256:93bd9d4e676c7716073423a3bad24d0519b357ad4284042f88c983e04885e107
+hash: sha256:a9c9e8b053e6f5ffe703719a2cac7b50c7263f0379c491b68f4322712fe1491e
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
